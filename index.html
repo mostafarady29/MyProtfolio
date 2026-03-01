@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mostafa Rady | Full-Stack Developer & CS Engineer</title>
+    <meta name="description"
+        content="Portfolio of Mostafa Rady Mohamed – Computer Engineering student, Full-Stack Developer, Penetration Tester, NASA Space Apps Chapter Founder." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ─── NAVBAR ─── -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">&lt;Mostafa /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certs">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="mailto:mostafa.rady.mo@gmail.com" class="btn-primary nav-cta">Hire Me</a>
+            <button id="menu-toggle" aria-label="Open menu">&#9776;</button>
+        </div>
+        <div id="mobile-menu">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certs">Certifications</a>
+            <a href="#contact">Contact</a>
+            <a href="mailto:mostafa.rady.mo@gmail.com" class="btn-primary">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- ─── HERO ─── -->
+    <section id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-container">
+            <div class="hero-content-left">
+                <p class="hero-greeting">👋 Hello, I'm</p>
+                <h1 class="hero-name">Mostafa Rady</h1>
+                <div class="hero-role-wrap">
+                    <span class="hero-role-prefix">I build </span>
+                    <span id="typed-text" class="hero-role-typed"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-desc">
+                    Computer Engineering student · Full-Stack Developer · Penetration Tester ·
+                    Founder of NASA Space Apps Chapter KFS
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-outline">Get In Touch</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Projects</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Coding</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num">7+</span><span class="stat-label">Certs</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat"><span class="stat-num">2021</span><span class="stat-label">NASA Chapter</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-right">
+                <div class="hero-image-wrapper">
+                    <img src="me.jpg" alt="Mostafa Rady" class="hero-large-photo" id="hero-photo"
+                        onerror="this.style.display='none';document.getElementById('hero-initials-large').style.display='flex'" />
+                    <div class="hero-initials-large" id="hero-initials-large">MR</div>
+                    <!-- Decorative elements for the image -->
+                    <div class="hero-deco-box"></div>
+                    <div class="hero-deco-dots"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section id="about">
+        <div class="section-container">
+            <div class="section-tag">Who I Am</div>
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-avatar-wrap">
+                    <div class="about-photo-container">
+                        <img src="me.jpg" alt="Mostafa Rady"
+                            onerror="this.style.display='none';document.getElementById('about-initials').style.display='flex'"
+                            class="about-photo-img" />
+                        <div class="about-avatar-fallback" id="about-initials">MR</div>
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-ring ring2"></div>
+                    </div>
+                    <div class="about-badge">
+                        <span class="badge-dot"></span> Open to opportunities
+                    </div>
+                    <div class="about-location">
+                        <span>📍</span> Kafr El-Sheikh, Egypt
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>
+                        I'm <strong>Mostafa Rady Mohamed</strong>, a Computer Engineering & Automation Control student
+                        at <strong>Kafr El-Sheikh University</strong> (graduating 2027), passionate about
+                        <strong>Full-Stack Development</strong>, <strong>Penetration Testing</strong>, and
+                        <strong>Systems Engineering</strong>.
+                    </p>
+                    <p>
+                        I founded the <strong>NASA Space Apps Chapter KFS</strong> at my university — organizing
+                        events and guiding teams to build tech solutions for global challenges. I also work as a
+                        <strong>Junior Robotics & STEM Instructor</strong> at Techno Kids, teaching Arduino,
+                        LEGO SPIKE, and programming to the next generation.
+                    </p>
+                    <p>
+                        From building compilers that understand <strong>Arabic source code</strong> to AI-powered
+                        research platforms and cache simulators — I thrive at the intersection of
+                        low-level systems and beautiful user experiences.
+                    </p>
+                    <div class="about-chips">
+                        <span class="chip">🚀 NASA Space Apps Founder</span>
+                        <span class="chip">🔐 Penetration Tester</span>
+                        <span class="chip">🤖 Robotics Instructor</span>
+                        <span class="chip">🏆 IEEE Member</span>
+                        <span class="chip">🌍 CTF Competitor</span>
+                        <span class="chip">❤️ STEM Volunteer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── SKILLS ─── -->
+    <section id="skills">
+        <div class="section-container">
+            <div class="section-tag">What I Know</div>
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Frontend</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <span>HTML / CSS</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>JavaScript</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>React / TSX</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>TailwindCSS</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="78"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Backend & Systems</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <span>Node.js / Express</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>Python / FastAPI</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>REST API Design</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>Compiler Design / AST</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="78"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🔐</div>
+                    <h3>Cybersecurity</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <span>Nmap / Reconnaissance</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>Burp Suite</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>Wireshark / Metasploit</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="72"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>CTF / Pentesting</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="78"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Hardware & Tools</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar-item">
+                            <span>Arduino / Embedded</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>LEGO SPIKE / WeDo</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>PostgreSQL / SQL Server</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <span>Git CLI / Linux</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-w="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── PROJECTS ─── -->
+    <section id="projects">
+        <div class="section-container">
+            <div class="section-tag">What I've Built</div>
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+
+                <article class="project-card featured" id="proj-insight">
+                    <div class="project-badge">Featured</div>
+                    <div class="project-icon">🔬</div>
+                    <h3>Insight – Scientific Research Platform</h3>
+                    <p>
+                        Full-stack research management platform with AI-powered paper recommendations,
+                        PDF-based Q&A assistant (RAG), author analytics, JWT auth, and a clean React UI.
+                    </p>
+                    <div class="project-tags">
+                        <span>React</span><span>Node.js</span><span>SQL Server</span>
+                        <span>Python AI / RAG</span><span>JWT</span><span>TailwindCSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-outline-sm">🔗 View Project</a>
+                        <a href="https://github.com/mostafarady9" target="_blank" class="btn-ghost-sm">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" id="proj-mp">
+                    <div class="project-icon">🏛️</div>
+                    <h3>MP Citizen Request System</h3>
+                    <p>
+                        Full-stack request management for an MP's office. Citizens submit complaints,
+                        staff track & assign them, with AWS S3 file uploads and live admin dashboard.
+                    </p>
+                    <div class="project-tags">
+                        <span>Node.js</span><span>Express</span><span>PostgreSQL</span>
+                        <span>AWS S3</span><span>JWT</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-outline-sm">🔗 View Project</a>
+                        <a href="https://github.com/mostafarady9" target="_blank" class="btn-ghost-sm">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" id="proj-ecommerce">
+                    <div class="project-icon">🛒</div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>
+                        Complete online shopping platform with product listings, cart system, user auth,
+                        and an admin panel for managing inventory and orders.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML/CSS/JS</span><span>Node.js</span><span>Admin Panel</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-outline-sm">🔗 View Project</a>
+                        <a href="https://github.com/mostafarady9" target="_blank" class="btn-ghost-sm">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" id="proj-compiler">
+                    <div class="project-icon">🈯</div>
+                    <h3>Arabic Programming Language Compiler</h3>
+                    <p>
+                        Full compiler pipeline for an Arabic-syntax programming language: Lexer → Parser → AST →
+                        Semantic Analyzer → x86-64 Assembly. Supports functions, loops & recursion.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span><span>Compiler Design</span><span>x86-64 ASM</span>
+                        <span>UTF-8 / AST</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-outline-sm">🔗 View Project</a>
+                        <a href="https://github.com/mostafarady9" target="_blank" class="btn-ghost-sm">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" id="proj-cache">
+                    <div class="project-icon">⚡</div>
+                    <h3>Cache Visualizer</h3>
+                    <p>
+                        Interactive browser-based CPU cache simulator. Supports Direct Mapping, Set-Associative,
+                        MESI coherence, Write-Back/Through, and step-by-step visualization with queue display.
+                    </p>
+                    <div class="project-tags">
+                        <span>JavaScript</span><span>Computer Architecture</span><span>MESI Protocol</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-outline-sm">🔗 View Project</a>
+                        <a href="https://github.com/mostafarady9" target="_blank" class="btn-ghost-sm">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" id="proj-pentesting">
+                    <div class="project-icon">🔐</div>
+                    <h3>Cybersecurity & Pentesting Lab</h3>
+                    <p>
+                        Network security assessments and vulnerability research using Nmap, Burp Suite,
+                        Wireshark, and Metasploit in controlled environments. Active CTF competitor.
+                    </p>
+                    <div class="project-tags">
+                        <span>Pentesting</span><span>Nmap</span><span>Burp Suite</span>
+                        <span>Wireshark</span><span>Metasploit</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-outline-sm">🔗 View Project</a>
+                        <a href="https://github.com/mostafarady9" target="_blank" class="btn-ghost-sm">GitHub →</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── EXPERIENCE ─── -->
+    <section id="experience">
+        <div class="section-container">
+            <div class="section-tag">My Journey</div>
+            <h2 class="section-title">Experience & Leadership</h2>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Oct 2025 – Present</div>
+                    <div class="timeline-card">
+                        <h3>Junior Robotics & STEM Instructor</h3>
+                        <span class="timeline-company">🏢 Techno Kids & Techno Future · Egypt</span>
+                        <ul>
+                            <li>Designed hands-on robotics sessions using Arduino, LEGO SPIKE, and WeDo 2.0</li>
+                            <li>Taught loops, conditional logic, and sensor integration via project-based learning</li>
+                            <li>Guided students in building line-followers, obstacle-avoidance & firefighting robots
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot accent2"></div>
+                    <div class="timeline-date">2021 – Present</div>
+                    <div class="timeline-card">
+                        <h3>Founder & Chapter Lead</h3>
+                        <span class="timeline-company">🚀 NASA Space Apps Chapter (NSAC KFS) · KFS University</span>
+                        <ul>
+                            <li>Founded the university-affiliated NASA Space Apps chapter from the ground up</li>
+                            <li>Organized events and guided student teams solving global challenges with tech</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot accent3"></div>
+                    <div class="timeline-date">2023 – Present</div>
+                    <div class="timeline-card">
+                        <h3>Active CTF Competitor & Peer Mentor</h3>
+                        <span class="timeline-company">🏴 Capture The Flag Competitions</span>
+                        <ul>
+                            <li>Competed in local & online CTF challenges, honing ethical hacking skills</li>
+                            <li>Mentored junior students on web vulnerabilities and network scanning</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Dec 2023 – Present</div>
+                    <div class="timeline-card">
+                        <h3>Volunteer – Civil Rights & Social Action</h3>
+                        <span class="timeline-company">❤️ Resala Charity Organization · Egypt</span>
+                        <ul>
+                            <li>Organized community outreach programs and social support initiatives</li>
+                            <li>Led logistical planning and resource distribution efforts</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CERTIFICATIONS ─── -->
+    <section id="certs">
+        <div class="section-container">
+            <div class="section-tag">Achievements</div>
+            <h2 class="section-title">Certifications & Awards</h2>
+            <div class="certs-grid">
+                <div class="cert-card gold">
+                    <div class="cert-icon">🏆</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Certificate of Honor – IEEE CASS Competition</div>
+                        <div class="cert-issuer">IEEE Egypt Section & Nile University · 2026</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🌐</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Introduction to Network Security</div>
+                        <div class="cert-issuer">Cisco Networking Academy</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🔗</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Networking Foundations: Networking Basics</div>
+                        <div class="cert-issuer">Cisco Networking Academy</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🐙</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Git Command Line Certificate</div>
+                        <div class="cert-issuer">Git Certification</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🐍</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Python for Beginners</div>
+                        <div class="cert-issuer">University of Michigan · Coursera</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🤖</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Certified Technical Instructor</div>
+                        <div class="cert-issuer">Techno Kids / Techno Future</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🥇</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Coach Recognition – FIRST® LEGO® League</div>
+                        <div class="cert-issuer">FLL Explore Egypt Championship</div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🌐</div>
+                    <div class="cert-text">
+                        <div class="cert-title">Computer Network Fundamentals</div>
+                        <div class="cert-issuer">Implementation Certification</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="section-tag">Let's Talk</div>
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-desc">
+                        Whether you have a project in mind, want to collaborate, or just want to say hi —
+                        my inbox is always open. Let's build something amazing together!
+                    </p>
+                    <div class="contact-items">
+                        <a href="mailto:mostafa.rady.mo@gmail.com" class="contact-item" id="contact-email">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <div class="contact-item-label">Email</div>
+                                <div class="contact-item-value">mostafa.rady.mo@gmail.com</div>
+                            </div>
+                        </a>
+                        <a href="tel:+201064020579" class="contact-item" id="contact-phone">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <div class="contact-item-label">Phone</div>
+                                <div class="contact-item-value">+20 106 402 0579</div>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/mostafarady9" target="_blank" class="contact-item"
+                            id="contact-linkedin">
+                            <div class="contact-icon">💼</div>
+                            <div>
+                                <div class="contact-item-label">LinkedIn</div>
+                                <div class="contact-item-value">linkedin.com/in/mostafarady9</div>
+                            </div>
+                        </a>
+                        <a href="https://github.com/mostafarady9" target="_blank" class="contact-item"
+                            id="contact-github">
+                            <div class="contact-icon">🐙</div>
+                            <div>
+                                <div class="contact-item-label">GitHub</div>
+                                <div class="contact-item-value">github.com/mostafarady9</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-w" id="form-submit">Send Message 🚀</button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer id="footer">
+        <div class="footer-inner">
+            <span class="nav-logo">&lt;Mostafa Rady /&gt;</span>
+            <p>Made with ❤️ from Kafr El-Sheikh, Egypt · © 2025</p>
+            <div class="footer-links">
+                <a href="#hero">Top</a>
+                <a href="#projects">Projects</a>
+                <a href="https://linkedin.com/in/mostafarady9" target="_blank">LinkedIn</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
